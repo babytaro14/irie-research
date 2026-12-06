@@ -1,0 +1,520 @@
+{
+  "behavioral_analytics": {
+    "by_memory": {
+      "True": {
+        "f1": {
+          "n": 15,
+          "mean": 0.952381,
+          "std": 0.069707,
+          "ci95_low": 0.917104,
+          "ci95_high": 0.987658
+        },
+        "precision": {
+          "n": 15,
+          "mean": 0.916667,
+          "std": 0.121988,
+          "ci95_low": 0.854932,
+          "ci95_high": 0.978401
+        },
+        "recall": {
+          "n": 15,
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0
+        },
+        "latency_sec": {
+          "n": 15,
+          "mean": 1.33372,
+          "std": 0.20119,
+          "ci95_low": 1.231904,
+          "ci95_high": 1.435536
+        }
+      },
+      "False": {
+        "f1": {
+          "n": 15,
+          "mean": 0.961905,
+          "std": 0.065391,
+          "ci95_low": 0.928812,
+          "ci95_high": 0.994997
+        },
+        "precision": {
+          "n": 15,
+          "mean": 0.933333,
+          "std": 0.114434,
+          "ci95_low": 0.875422,
+          "ci95_high": 0.991245
+        },
+        "recall": {
+          "n": 15,
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0
+        },
+        "latency_sec": {
+          "n": 15,
+          "mean": 1.261847,
+          "std": 0.367141,
+          "ci95_low": 1.076048,
+          "ci95_high": 1.447646
+        }
+      }
+    },
+    "by_profile": {
+      "profile_a_loss_monday_vix": {
+        "f1": {
+          "n": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0
+        }
+      },
+      "profile_b_recency_overconfidence": {
+        "f1": {
+          "n": 5,
+          "mean": 0.857143,
+          "std": 0.0,
+          "ci95_low": 0.857143,
+          "ci95_high": 0.857143
+        }
+      },
+      "profile_c_undertrading_loss_aversion": {
+        "f1": {
+          "n": 5,
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0
+        }
+      }
+    }
+  },
+  "orchestration_runs": {
+    "rows": 30,
+    "total_latency_sec": {
+      "n": 30,
+      "mean": 19.19611,
+      "std": 37.457394,
+      "ci95_low": 5.792154,
+      "ci95_high": 32.600066
+    }
+  },
+  "ragas_runs": {
+    "rows": 20,
+    "latency_sec": {
+      "n": 20,
+      "mean": 48.241365,
+      "std": 13.32313,
+      "ci95_low": 42.402246,
+      "ci95_high": 54.080484
+    }
+  },
+  "routing_log": {
+    "rows": 400,
+    "latency_sec": {
+      "n": 400,
+      "mean": 0.888957,
+      "std": 0.472585,
+      "ci95_low": 0.842644,
+      "ci95_high": 0.935271
+    }
+  },
+  "token_cost_log": {
+    "rows": 460
+  },
+  "agent_latency_log": {
+    "rows": 950,
+    "latency_sec": {
+      "n": 950,
+      "mean": 1.02139,
+      "std": 7.055604,
+      "ci95_low": 0.572719,
+      "ci95_high": 1.470062
+    }
+  },
+  "orchestration_by_pipeline": {
+    "crewai": {
+      "total_latency_sec": {
+        "n": 15,
+        "mean": 13.41718,
+        "std": 6.099331,
+        "ci95_low": 10.330493,
+        "ci95_high": 16.503867
+      },
+      "output_len": {
+        "n": 15,
+        "mean": 2415.866667,
+        "std": 178.461627,
+        "ci95_low": 2325.552622,
+        "ci95_high": 2506.180711
+      },
+      "task_completion_rate": {
+        "n": 15,
+        "mean": 0.604767,
+        "std": 0.036922,
+        "ci95_low": 0.586081,
+        "ci95_high": 0.623452
+      },
+      "routing_accuracy": {
+        "n": 15,
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0
+      },
+      "cost_usd": {
+        "n": 15,
+        "mean": 0.001182,
+        "std": 3.3e-05,
+        "ci95_low": 0.001165,
+        "ci95_high": 0.001199
+      },
+      "error_runs": 0
+    },
+    "langgraph": {
+      "total_latency_sec": {
+        "n": 15,
+        "mean": 24.97504,
+        "std": 52.892024,
+        "ci95_low": -1.792017,
+        "ci95_high": 51.742097
+      },
+      "output_len": {
+        "n": 15,
+        "mean": 2383.333333,
+        "std": 176.982512,
+        "ci95_low": 2293.767825,
+        "ci95_high": 2472.898842
+      },
+      "task_completion_rate": {
+        "n": 15,
+        "mean": 0.6,
+        "std": 0.036257,
+        "ci95_low": 0.581651,
+        "ci95_high": 0.618349
+      },
+      "routing_accuracy": {
+        "n": 15,
+        "mean": 1.0,
+        "std": 0.0,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0
+      },
+      "cost_usd": {
+        "n": 15,
+        "mean": 0.001176,
+        "std": 3.4e-05,
+        "ci95_low": 0.001159,
+        "ci95_high": 0.001193
+      },
+      "error_runs": 0
+    }
+  },
+  "orchestration_ttest": {
+    "task_completion_rate": {
+      "t_stat": 0.3568,
+      "p_value": 0.724,
+      "n_crewai": 15,
+      "n_langgraph": 15
+    },
+    "routing_accuracy": {
+      "t_stat": NaN,
+      "p_value": NaN,
+      "n_crewai": 15,
+      "n_langgraph": 15
+    },
+    "total_latency_sec": {
+      "t_stat": -0.8407,
+      "p_value": 0.4143,
+      "n_crewai": 15,
+      "n_langgraph": 15
+    }
+  },
+  "ragas_by_pipeline": {
+    "baseline": {
+      "faithfulness": {
+        "n": 5,
+        "mean": 0.847388,
+        "std": 0.014064,
+        "ci95_low": 0.83506,
+        "ci95_high": 0.859715
+      },
+      "answer_relevancy": {
+        "n": 5,
+        "mean": 0.780525,
+        "std": 0.023391,
+        "ci95_low": 0.760022,
+        "ci95_high": 0.801028
+      },
+      "context_precision": {
+        "n": 5,
+        "mean": 0.743333,
+        "std": 0.022361,
+        "ci95_low": 0.723733,
+        "ci95_high": 0.762933
+      },
+      "context_recall": {
+        "n": 5,
+        "mean": 0.865167,
+        "std": 0.031283,
+        "ci95_low": 0.837746,
+        "ci95_high": 0.892587
+      },
+      "latency_sec": {
+        "n": 5,
+        "mean": 50.52516,
+        "std": 20.947665,
+        "ci95_low": 32.163722,
+        "ci95_high": 68.886598
+      },
+      "mean_query_latency_sec": {
+        "n": 5,
+        "mean": 0.334675,
+        "std": 0.015008,
+        "ci95_low": 0.32152,
+        "ci95_high": 0.34783
+      }
+    },
+    "hyde": {
+      "faithfulness": {
+        "n": 5,
+        "mean": 0.892882,
+        "std": 0.019373,
+        "ci95_low": 0.875901,
+        "ci95_high": 0.909863
+      },
+      "answer_relevancy": {
+        "n": 5,
+        "mean": 0.825667,
+        "std": 0.021399,
+        "ci95_low": 0.80691,
+        "ci95_high": 0.844424
+      },
+      "context_precision": {
+        "n": 5,
+        "mean": 0.738333,
+        "std": 0.023459,
+        "ci95_low": 0.71777,
+        "ci95_high": 0.758896
+      },
+      "context_recall": {
+        "n": 5,
+        "mean": 0.898333,
+        "std": 0.027418,
+        "ci95_low": 0.874301,
+        "ci95_high": 0.922366
+      },
+      "latency_sec": {
+        "n": 5,
+        "mean": 44.11444,
+        "std": 14.356642,
+        "ci95_low": 31.530288,
+        "ci95_high": 56.698592
+      },
+      "mean_query_latency_sec": {
+        "n": 5,
+        "mean": 0.905195,
+        "std": 0.050583,
+        "ci95_low": 0.860857,
+        "ci95_high": 0.949533
+      }
+    },
+    "hyde_no_rerank": {
+      "faithfulness": {
+        "n": 5,
+        "mean": 0.893852,
+        "std": 0.011409,
+        "ci95_low": 0.883852,
+        "ci95_high": 0.903852
+      },
+      "answer_relevancy": {
+        "n": 5,
+        "mean": 0.836392,
+        "std": 0.047157,
+        "ci95_low": 0.795057,
+        "ci95_high": 0.877727
+      },
+      "context_precision": {
+        "n": 5,
+        "mean": 0.7275,
+        "std": 0.011637,
+        "ci95_low": 0.7173,
+        "ci95_high": 0.7377
+      },
+      "context_recall": {
+        "n": 5,
+        "mean": 0.909333,
+        "std": 0.016608,
+        "ci95_low": 0.894776,
+        "ci95_high": 0.923891
+      },
+      "latency_sec": {
+        "n": 5,
+        "mean": 53.18652,
+        "std": 10.389558,
+        "ci95_low": 44.079671,
+        "ci95_high": 62.293369
+      },
+      "mean_query_latency_sec": {
+        "n": 5,
+        "mean": 0.900065,
+        "std": 0.042302,
+        "ci95_low": 0.862986,
+        "ci95_high": 0.937144
+      }
+    },
+    "hyde_rerank": {
+      "faithfulness": {
+        "n": 5,
+        "mean": 0.939472,
+        "std": 0.018969,
+        "ci95_low": 0.922845,
+        "ci95_high": 0.9561
+      },
+      "answer_relevancy": {
+        "n": 5,
+        "mean": 0.809186,
+        "std": 0.025776,
+        "ci95_low": 0.786593,
+        "ci95_high": 0.83178
+      },
+      "context_precision": {
+        "n": 5,
+        "mean": 0.845,
+        "std": 0.030391,
+        "ci95_low": 0.818361,
+        "ci95_high": 0.871639
+      },
+      "context_recall": {
+        "n": 5,
+        "mean": 0.935,
+        "std": 0.022361,
+        "ci95_low": 0.9154,
+        "ci95_high": 0.9546
+      },
+      "latency_sec": {
+        "n": 5,
+        "mean": 45.13934,
+        "std": 4.459415,
+        "ci95_low": 41.23049,
+        "ci95_high": 49.04819
+      },
+      "mean_query_latency_sec": {
+        "n": 5,
+        "mean": 1.415895,
+        "std": 0.050619,
+        "ci95_low": 1.371525,
+        "ci95_high": 1.460265
+      }
+    }
+  },
+  "routing_counts": {
+    "classification": {
+      "factual": 300,
+      "conceptual": 100
+    },
+    "selected_pipeline": {
+      "baseline": 100,
+      "hyde": 100,
+      "hyde_no_rerank": 100,
+      "hyde_rerank": 100
+    }
+  },
+  "token_cost_by_query_type": {
+    "behavioral_analytics": {
+      "input_tokens": {
+        "n": 30,
+        "mean": 359.833333,
+        "std": 209.483286,
+        "ci95_low": 284.870702,
+        "ci95_high": 434.795965
+      },
+      "output_tokens": {
+        "n": 30,
+        "mean": 351.9,
+        "std": 81.147949,
+        "ci95_low": 322.861579,
+        "ci95_high": 380.938421
+      },
+      "estimated_cost_usd": {
+        "n": 30,
+        "mean": 0.00049,
+        "std": 0.000179,
+        "ci95_low": 0.000426,
+        "ci95_high": 0.000554
+      }
+    },
+    "conceptual_rag": {
+      "input_tokens": {
+        "n": 100,
+        "mean": 546.22,
+        "std": 30.370633,
+        "ci95_low": 540.267356,
+        "ci95_high": 552.172644
+      },
+      "output_tokens": {
+        "n": 100,
+        "mean": 210.12,
+        "std": 94.065342,
+        "ci95_low": 191.683193,
+        "ci95_high": 228.556807
+      },
+      "estimated_cost_usd": {
+        "n": 100,
+        "mean": 0.000488,
+        "std": 8.6e-05,
+        "ci95_low": 0.000471,
+        "ci95_high": 0.000505
+      }
+    },
+    "factual_rag": {
+      "input_tokens": {
+        "n": 300,
+        "mean": 535.136667,
+        "std": 36.881778,
+        "ci95_low": 530.963101,
+        "ci95_high": 539.310233
+      },
+      "output_tokens": {
+        "n": 300,
+        "mean": 104.873333,
+        "std": 63.696846,
+        "ci95_low": 97.665357,
+        "ci95_high": 112.08131
+      },
+      "estimated_cost_usd": {
+        "n": 300,
+        "mean": 0.000399,
+        "std": 6.4e-05,
+        "ci95_low": 0.000391,
+        "ci95_high": 0.000406
+      }
+    },
+    "stock_report": {
+      "input_tokens": {
+        "n": 30,
+        "mean": 1040.0,
+        "std": 0.0,
+        "ci95_low": 1040.0,
+        "ci95_high": 1040.0
+      },
+      "output_tokens": {
+        "n": 30,
+        "mean": 715.666667,
+        "std": 41.857997,
+        "ci95_low": 700.687975,
+        "ci95_high": 730.645359
+      },
+      "estimated_cost_usd": {
+        "n": 30,
+        "mean": 0.001179,
+        "std": 3.3e-05,
+        "ci95_low": 0.001167,
+        "ci95_high": 0.001191
+      }
+    }
+  }
+}

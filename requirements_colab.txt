@@ -1,0 +1,17 @@
+langchain-groq
+langchain-core
+langchain-community
+langgraph
+chromadb
+sentence-transformers
+# Pin ragas to last version before the langchain_community.chat_models.vertexai import was added
+ragas==0.1.21
+datasets
+langchain-openai
+yfinance
+pandas
+numpy
+lxml
+html5lib
+beautifulsoup4
+scipy

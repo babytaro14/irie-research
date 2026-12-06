@@ -1,0 +1,6 @@
+crewai
+crewai-tools
+yfinance
+streamlit
+pytz
+python-dotenv

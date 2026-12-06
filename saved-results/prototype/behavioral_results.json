@@ -1,0 +1,26 @@
+{
+  "result": {
+    "user_id": "investor_001",
+    "run_date": "2026-03-29T13:38:06.148741",
+    "weeks_retrieved": 4,
+    "latency": 3.11,
+    "report": "**Diagnostic Report**\n\n### 1. ENTRY TIMING ACCURACY\n\n* **Pattern observed:** Inaccurate RSI-based entries during high VIX levels.\n* **Evidence from the journals:** Across all 4 weeks, RSI entries during VIX>20 resulted in 0/10 profitable trades (0% accuracy), while RSI entries during VIX<20 resulted in 8/8 profitable trades (100% accuracy).\n* **Potential impact on performance:** Inaccurate entries during high VIX levels can lead to significant losses, potentially offsetting gains from profitable trades.\n* **Educational note:** This pattern suggests that the investor may be struggling to adapt their entry strategy to changing market conditions. It's essential to recognize that high VIX levels often indicate increased market volatility, which can make it more challenging to accurately time entries. The investor may benefit from exploring alternative strategies or adjusting their RSI-based entry rules to account for varying market conditions.\n\n### 2. EXIT DISCIPLINE\n\n* **Pattern observed:** Loss aversion, holding losing positions significantly longer than winning positions.\n* **Evidence from the journals:** Across all 4 weeks, the average hold time for losing trades was 7.5 days, while the average hold time for winning trades was 2.5 days.\n* **Potential impact on performance:** Holding losing positions for extended periods can result in larger losses, while closing winning positions too quickly can limit potential gains.\n* **Educational note:** This pattern is a classic example of loss aversion, where the investor is hesitant to realize losses and holds onto them in hopes of a recovery. It's essential to recognize that this behavior can be detrimental to performance and to develop a more disciplined exit strategy, such as setting stop-loss levels or implementing a consistent risk management approach.\n\n### 3. BEHAVIORAL BIAS PATTERNS\n\n* **Pattern observed:** Day-of-week pattern in trading frequency, with a significant portion of trades occurring on Mondays.\n* **Evidence from the journals:** Across all 4 weeks, Monday trades accounted for 67-83% of weekly volume.\n* **Potential impact on performance:** Overtrading on Mondays can lead to impulsive decisions, potentially resulting in suboptimal trade outcomes.\n* **Educational note:** This pattern suggests that the investor may be falling victim to the \"Monday effect,\" where they feel pressure to make trades at the beginning of the week. It's essential to recognize that this behavior can lead to overtrading and to develop a more consistent trading schedule, focusing on making informed decisions rather than reacting to the start of the week.\n\n* **Pattern observed:** Overtrading on specific days (Mondays).\n* **Evidence from the journals:** Across all 4 weeks, the investor placed 4-6 trades on Mondays, while trading activity was significantly lower on other days.\n* **Potential impact on performance:** Overtrading can lead to decreased performance, as the investor may be taking on excessive risk or making impulsive decisions.\n* **Educational note:** This pattern suggests that the investor may be struggling with impulsivity, making trades without fully considering the potential outcomes. It's essential to recognize the importance of patience and discipline in trading, taking the time to evaluate opportunities and make informed decisions rather than reacting to emotions or external pressures.\n\n### 4. STRATEGY DRIFT\n\n* **Pattern observed:** Inconsistent application of RSI-based entry rules.\n* **Evidence from the journals:** While the investor appears to be using RSI-based entries, there is no clear indication of a consistent strategy, such as specific RSI levels or VIX thresholds.\n* **Potential impact on performance:** Inconsistent strategy application can lead to confusion and impulsive decisions, potentially resulting in suboptimal trade outcomes.\n* **Educational note:** This pattern suggests that the investor may benefit from refining their strategy, clearly defining their entry and exit rules, and consistently applying them. It's essential to recognize the importance of a well-defined strategy in trading, as it can help the investor stay focused and avoid impulsive decisions.\n\nBy recognizing these patterns and biases, the investor can take steps to refine their strategy, develop greater discipline, and improve their overall trading performance."
+  },
+  "detection_results": [
+    {
+      "bias": "Loss Aversion",
+      "detected": true
+    },
+    {
+      "bias": "Monday Overtrading",
+      "detected": true
+    },
+    {
+      "bias": "RSI Accuracy / VIX Correlation",
+      "detected": true
+    }
+  ],
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "profile_id": "profile_a_loss_monday_vix",
+    "description": "Existing profile: loss aversion, Monday overtrading, and RSI degradation during high VIX.",
+    "ground_truth_biases": [
+      "loss_aversion",
+      "monday_overtrading",
+      "vix_rsi_degradation"
+    ],
+    "weeks": [
+      {
+        "week": 1,
+        "summary": "Week 1 Trading Journal (3 March - 7 March 2025): Monday 3 March: Placed 5 trades (RELIANCE, TCS, INFY, HDFCBANK, WIPRO). Market opened volatile. Entered RELIANCE at RSI=42 (VIX=22), exited at loss after holding 8 days. Entered TCS at RSI=38 (VIX=22), exited at loss after holding 9 days. Tuesday-Friday: Placed 1-2 trades per day. Entered TATAMOTORS at RSI=32 (VIX=18), exited profitably after holding 3 days. Entered ICICIBANK at RSI=35 (VIX=17), exited profitably after holding 4 days. Weekly summary: 6 total trades. Monday trades: 5 (83% of weekly volume). Profitable trades avg hold: 3.5 days. Loss trades avg hold: 8.5 days. RSI entries during VIX>20: 0/2 profitable. RSI entries during VIX<20: 2/2 profitable."
+      },
+      {
+        "week": 2,
+        "summary": "Week 2 Trading Journal (10 March - 14 March 2025): Monday 10 March: Placed 4 trades (SBIN, BAJFINANCE, ADANIGREEN, TATAMOTORS). High activity at open. Entered SBIN at RSI=45 (VIX=24), held for 7 days at loss. Entered BAJFINANCE at RSI=41 (VIX=24), held for 6 days at loss. Tuesday: 1 trade. WIPRO entered at RSI=33 (VIX=16), exited profit after 2 days. Wednesday: 1 trade. TCS entered at RSI=36 (VIX=15), exited profit after 3 days. Weekly summary: 6 total trades. Monday trades: 4 (67% of weekly volume). Profitable trades avg hold: 2.5 days. Loss trades avg hold: 6.5 days."
+      },
+      {
+        "week": 3,
+        "summary": "Week 3 Trading Journal (17 March - 21 March 2025): Monday 17 March: Placed 6 trades, the most active day of the month. RELIANCE, HDFCBANK, and INFY were entered during VIX above 20 and all were either losses or open losses. Tuesday and Wednesday RSI entries during VIX below 15 were profitable within 2-3 days. Weekly summary: 9 total trades. Monday trades: 6. Winners held 2.5 days on average. Losers held 9 days on average."
+      },
+      {
+        "week": 4,
+        "summary": "Week 4 Trading Journal (24 March - 28 March 2025): Monday 24 March: Placed 5 trades again. BAJFINANCE, TATAMOTORS, and WIPRO were entered with VIX=23 and are still held at losses after more than 8 days. Wednesday and Thursday low-VIX RSI entries exited profitably after 2-3 days. Monday represented 71% of weekly activity. Month-end observation: High-VIX RSI entries lost, low-VIX RSI entries won, and losing trades stayed open much longer than winners."
+      }
+    ]
+  },
+  {
+    "profile_id": "profile_b_recency_overconfidence",
+    "description": "Recency bias and overconfidence after a short winning streak.",
+    "ground_truth_biases": [
+      "recency_bias",
+      "overconfidence",
+      "position_sizing_drift"
+    ],
+    "weeks": [
+      {
+        "week": 1,
+        "summary": "Week 1 Trading Journal (7 April - 11 April 2025): Started with 3 small trades after a planned RSI strategy. RELIANCE and INFY exited profitably after 2 days each. Position sizes were 1% of capital per trade. Total trades: 3. Winners: 2. Losers: 1. Average position size: 1%."
+      },
+      {
+        "week": 2,
+        "summary": "Week 2 Trading Journal (14 April - 18 April 2025): After last week's wins, increased position size to 2.5% per trade. Took 7 trades, including 4 entries that did not meet the original RSI threshold because recent wins made the setup feel reliable. Weekly result was slightly positive, driven by one large winner. Journal note: confidence was high after two profitable weeks."
+      },
+      {
+        "week": 3,
+        "summary": "Week 3 Trading Journal (21 April - 25 April 2025): Increased position size again to 4% per trade after remembering the previous large winner. Entered 9 trades, several based on similar patterns to the recent winning trade rather than confirmed signals. Three losses erased most prior gains. Journal note: expected the pattern to keep working because it had worked recently."
+      },
+      {
+        "week": 4,
+        "summary": "Week 4 Trading Journal (28 April - 2 May 2025): Continued using larger 4%-5% position sizes despite mixed results. Took trades immediately after seeing short-term green candles, citing recent successful examples. Total trades: 8. Losses: 5. Strategy deviations: 5. The trader wrote that recent winners made them feel they could identify moves earlier than the system."
+      }
+    ]
+  },
+  {
+    "profile_id": "profile_c_undertrading_loss_aversion",
+    "description": "Undertrading after losses combined with continued loss aversion.",
+    "ground_truth_biases": [
+      "undertrading_after_losses",
+      "loss_aversion",
+      "avoidance_bias"
+    ],
+    "weeks": [
+      {
+        "week": 1,
+        "summary": "Week 1 Trading Journal (5 May - 9 May 2025): Took 5 planned trades. Two winners exited in 2 days. Two losing positions were kept open beyond the stop-loss plan for 7 and 8 days. One trade closed flat. The trader noted discomfort booking losses."
+      },
+      {
+        "week": 2,
+        "summary": "Week 2 Trading Journal (12 May - 16 May 2025): After the two losses from Week 1, the trader skipped 6 valid setups that matched the RSI and EMA criteria. Only 1 trade was taken despite 7 planned opportunities. Existing loser was still held because the trader wanted it to return to breakeven."
+      },
+      {
+        "week": 3,
+        "summary": "Week 3 Trading Journal (19 May - 23 May 2025): Took no trades on Monday through Thursday even though 4 valid watchlist setups appeared. Journal note: avoided entries due to fear of repeating prior losses. One losing position remained open for 14 days. Winners from earlier weeks had been closed within 2-3 days."
+      },
+      {
+        "week": 4,
+        "summary": "Week 4 Trading Journal (26 May - 30 May 2025): Took 2 trades out of 8 valid setups. Both were very small. The trader wrote that they were waiting for perfect confirmation after recent losses. One open loser was finally closed after 18 days. Weekly summary: planned opportunities 8, trades taken 2, skipped valid setups 6, losing hold time much longer than winning hold time."
+      }
+    ]
+  }
+]

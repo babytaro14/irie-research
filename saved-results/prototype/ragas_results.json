@@ -1,0 +1,20 @@
+{
+  "baseline": {
+    "faithfulness": 0.8578,
+    "answer_relevancy": 0.5899,
+    "context_precision": 0.6,
+    "context_recall": 0.95
+  },
+  "hyde": {
+    "faithfulness": 0.8844,
+    "answer_relevancy": 0.5194,
+    "context_precision": 0.4917,
+    "context_recall": 0.9637
+  },
+  "hyde_rerank": {
+    "faithfulness": 0.8694,
+    "answer_relevancy": 0.5483,
+    "context_precision": 0.625,
+    "context_recall": 0.9425
+  }
+}

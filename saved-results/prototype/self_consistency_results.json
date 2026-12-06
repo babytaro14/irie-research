@@ -1,0 +1,868 @@
+{
+  "results": [
+    {
+      "id": 1,
+      "strategy": "stocks with RSI below 30 and above average volume",
+      "ground_truth": {
+        "rsi_max": 30,
+        "volume": "above_avg"
+      },
+      "greedy": {
+        "filters": {
+          "rsi_max": 30,
+          "volume": "above_avg"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.7
+      },
+      "sc_k3": {
+        "filters": {
+          "volume": "above_avg",
+          "rsi_max": 30
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.74
+      },
+      "sc_k5": {
+        "filters": {
+          "volume": "above_avg",
+          "rsi_max": 30
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 1.16
+      }
+    },
+    {
+      "id": 2,
+      "strategy": "oversold stocks where RSI is under 35 with MACD crossover",
+      "ground_truth": {
+        "rsi_max": 35,
+        "macd": "bullish_crossover"
+      },
+      "greedy": {
+        "filters": {
+          "rsi_max": 35,
+          "macd": "bullish_crossover"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.17
+      },
+      "sc_k3": {
+        "filters": {
+          "rsi_max": 35,
+          "macd": "bullish_crossover"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.71
+      },
+      "sc_k5": {
+        "filters": {
+          "rsi_max": 35,
+          "macd": "bullish_crossover"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 1.05
+      }
+    },
+    {
+      "id": 3,
+      "strategy": "find me stocks in uptrend with EMA9 above EMA20",
+      "ground_truth": {
+        "trend": "up",
+        "ema": "ema9_above_ema20"
+      },
+      "greedy": {
+        "filters": {
+          "trend": "up",
+          "ema": "ema9_above_ema20"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.2
+      },
+      "sc_k3": {
+        "filters": {
+          "ema": "ema9_above_ema20",
+          "trend": "up"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.72
+      },
+      "sc_k5": {
+        "filters": {
+          "ema": "ema9_above_ema20",
+          "trend": "up"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 1.04
+      }
+    },
+    {
+      "id": 4,
+      "strategy": "stocks with RSI greater than 70 that are overbought",
+      "ground_truth": {
+        "rsi_min": 70
+      },
+      "greedy": {
+        "filters": {
+          "rsi_min": 70
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.14
+      },
+      "sc_k3": {
+        "filters": {
+          "rsi_min": 70
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.62
+      },
+      "sc_k5": {
+        "filters": {
+          "rsi_min": 70
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 1.08
+      }
+    },
+    {
+      "id": 5,
+      "strategy": "momentum stocks where price is above VWAP and RSI between 50 and 65",
+      "ground_truth": {
+        "price": "above_vwap",
+        "rsi_min": 50,
+        "rsi_max": 65
+      },
+      "greedy": {
+        "filters": {
+          "price": "above_vwap",
+          "rsi_min": 50,
+          "rsi_max": 65
+        },
+        "score": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "latency": 0.31
+      },
+      "sc_k3": {
+        "filters": {
+          "rsi_max": 65,
+          "price": "above_vwap",
+          "rsi_min": 50
+        },
+        "score": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "latency": 0.81
+      },
+      "sc_k5": {
+        "filters": {
+          "rsi_max": 65,
+          "price": "above_vwap",
+          "rsi_min": 50
+        },
+        "score": {
+          "correct": 3,
+          "total": 3,
+          "accuracy": 1.0
+        },
+        "latency": 1.27
+      }
+    },
+    {
+      "id": 6,
+      "strategy": "show stocks where MACD line is above signal line",
+      "ground_truth": {
+        "macd": "macd_above_signal"
+      },
+      "greedy": {
+        "filters": {
+          "macd": "macd_above_signal"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.25
+      },
+      "sc_k3": {
+        "filters": {
+          "macd": "macd_above_signal"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.86
+      },
+      "sc_k5": {
+        "filters": {
+          "macd": "macd_above_signal"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 1.26
+      }
+    },
+    {
+      "id": 7,
+      "strategy": "deeply oversold stocks with RSI under 25",
+      "ground_truth": {
+        "rsi_max": 25
+      },
+      "greedy": {
+        "filters": {
+          "rsi_max": 25
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.14
+      },
+      "sc_k3": {
+        "filters": {
+          "rsi_max": 25
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.65
+      },
+      "sc_k5": {
+        "filters": {
+          "rsi_max": 25
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 1.08
+      }
+    },
+    {
+      "id": 8,
+      "strategy": "stocks in downtrend where EMA9 is below EMA20",
+      "ground_truth": {
+        "trend": "down",
+        "ema": "ema9_below_ema20"
+      },
+      "greedy": {
+        "filters": {
+          "trend": "down",
+          "ema": "ema9_below_ema20"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.27
+      },
+      "sc_k3": {
+        "filters": {
+          "ema": "ema9_below_ema20",
+          "trend": "down"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.73
+      },
+      "sc_k5": {
+        "filters": {
+          "ema": "ema9_below_ema20",
+          "trend": "down"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 1.09
+      }
+    },
+    {
+      "id": 9,
+      "strategy": "high volume breakout stocks with volume 2x the average",
+      "ground_truth": {
+        "volume": "2x_avg"
+      },
+      "greedy": {
+        "filters": {
+          "volume": "2x_avg"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.26
+      },
+      "sc_k3": {
+        "filters": {
+          "volume": "2x_avg"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.77
+      },
+      "sc_k5": {
+        "filters": {
+          "volume": "2x_avg"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 1.12
+      }
+    },
+    {
+      "id": 10,
+      "strategy": "stocks with RSI between 40 and 60 showing neutral momentum",
+      "ground_truth": {
+        "rsi_min": 40,
+        "rsi_max": 60
+      },
+      "greedy": {
+        "filters": {
+          "rsi_min": 40,
+          "rsi_max": 60
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.25
+      },
+      "sc_k3": {
+        "filters": {
+          "rsi_max": 60,
+          "rsi_min": 40
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.66
+      },
+      "sc_k5": {
+        "filters": {
+          "rsi_max": 60,
+          "rsi_min": 40
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 1.15
+      }
+    },
+    {
+      "id": 11,
+      "strategy": "bullish stocks where price closed above EMA20",
+      "ground_truth": {
+        "price": "above_ema20"
+      },
+      "greedy": {
+        "filters": {
+          "trend": "up",
+          "price": "above_ema20"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.28
+      },
+      "sc_k3": {
+        "filters": {
+          "trend": "up",
+          "price": "above_ema20"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.6
+      },
+      "sc_k5": {
+        "filters": {
+          "trend": "up",
+          "price": "above_ema20"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 1.22
+      }
+    },
+    {
+      "id": 12,
+      "strategy": "stocks where MACD is negative and RSI is below 40",
+      "ground_truth": {
+        "macd": "negative",
+        "rsi_max": 40
+      },
+      "greedy": {
+        "filters": {
+          "macd": "negative",
+          "rsi_max": 40
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.16
+      },
+      "sc_k3": {
+        "filters": {
+          "rsi_max": 40,
+          "macd": "negative"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.67
+      },
+      "sc_k5": {
+        "filters": {
+          "rsi_max": 40,
+          "macd": "negative"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.77
+      }
+    },
+    {
+      "id": 13,
+      "strategy": "find overbought stocks with RSI above 75",
+      "ground_truth": {
+        "rsi_min": 75
+      },
+      "greedy": {
+        "filters": {
+          "rsi_min": 75
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.25
+      },
+      "sc_k3": {
+        "filters": {
+          "rsi_min": 75
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.53
+      },
+      "sc_k5": {
+        "filters": {
+          "rsi_min": 75
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.95
+      }
+    },
+    {
+      "id": 14,
+      "strategy": "stocks with strong upward momentum where EMA9 just crossed above EMA20",
+      "ground_truth": {
+        "ema": "ema9_above_ema20"
+      },
+      "greedy": {
+        "filters": {
+          "ema": "ema9_above_ema20"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.28
+      },
+      "sc_k3": {
+        "filters": {
+          "ema": "ema9_above_ema20"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.79
+      },
+      "sc_k5": {
+        "filters": {
+          "ema": "ema9_above_ema20"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 1.31
+      }
+    },
+    {
+      "id": 15,
+      "strategy": "show me stocks trading below VWAP with high volume",
+      "ground_truth": {
+        "price": "below_vwap",
+        "volume": "above_avg"
+      },
+      "greedy": {
+        "filters": {
+          "price": "below_vwap",
+          "volume": "above_avg"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.3
+      },
+      "sc_k3": {
+        "filters": {
+          "volume": "above_avg",
+          "price": "below_vwap"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.84
+      },
+      "sc_k5": {
+        "filters": {
+          "volume": "above_avg",
+          "price": "below_vwap"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 1.32
+      }
+    },
+    {
+      "id": 16,
+      "strategy": "stocks with RSI under 30 and price near 52 week low",
+      "ground_truth": {
+        "rsi_max": 30,
+        "price": "near_52w_low"
+      },
+      "greedy": {
+        "filters": {
+          "rsi_max": 30,
+          "price": "near_52w_low"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.18
+      },
+      "sc_k3": {
+        "filters": {
+          "rsi_max": 30,
+          "price": "near_52w_low"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.68
+      },
+      "sc_k5": {
+        "filters": {
+          "rsi_max": 30,
+          "price": "near_52w_low"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 1.11
+      }
+    },
+    {
+      "id": 17,
+      "strategy": "neutral trend stocks where RSI is around 50",
+      "ground_truth": {
+        "rsi_min": 50,
+        "rsi_max": 50
+      },
+      "greedy": {
+        "filters": {
+          "trend": "sideways",
+          "rsi_min": 50,
+          "rsi_max": 50
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.34
+      },
+      "sc_k3": {
+        "filters": {
+          "trend": "sideways",
+          "rsi_max": 50,
+          "rsi_min": 50
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.7
+      },
+      "sc_k5": {
+        "filters": {
+          "trend": "sideways",
+          "rsi_max": 50,
+          "rsi_min": 50
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 1.07
+      }
+    },
+    {
+      "id": 18,
+      "strategy": "find stocks where MACD histogram is turning positive",
+      "ground_truth": {
+        "macd": "positive"
+      },
+      "greedy": {
+        "filters": {
+          "macd": "positive"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.26
+      },
+      "sc_k3": {
+        "filters": {
+          "macd": "positive"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 0.61
+      },
+      "sc_k5": {
+        "filters": {
+          "macd": "positive"
+        },
+        "score": {
+          "correct": 1,
+          "total": 1,
+          "accuracy": 1.0
+        },
+        "latency": 1.26
+      }
+    },
+    {
+      "id": 19,
+      "strategy": "stocks with consistent buying where volume is above average and price above EMA9",
+      "ground_truth": {
+        "volume": "above_avg",
+        "price": "above_ema9"
+      },
+      "greedy": {
+        "filters": {
+          "volume": "above_avg",
+          "price": "above_ema9"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.18
+      },
+      "sc_k3": {
+        "filters": {
+          "volume": "above_avg",
+          "price": "above_ema9"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 0.75
+      },
+      "sc_k5": {
+        "filters": {
+          "volume": "above_avg",
+          "price": "above_ema9"
+        },
+        "score": {
+          "correct": 2,
+          "total": 2,
+          "accuracy": 1.0
+        },
+        "latency": 1.26
+      }
+    },
+    {
+      "id": 20,
+      "strategy": "extremely overbought stocks where RSI exceeds 80",
+      "ground_truth": {
+        "rsi_min": 80
+      },
+      "greedy": {
+        "filters": {
+          "rsi_max": 80
+        },
+        "score": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "latency": 0.18
+      },
+      "sc_k3": {
+        "filters": {
+          "rsi_max": 80
+        },
+        "score": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "latency": 0.5
+      },
+      "sc_k5": {
+        "filters": {
+          "rsi_max": 80
+        },
+        "score": {
+          "correct": 0,
+          "total": 1,
+          "accuracy": 0.0
+        },
+        "latency": 0.96
+      }
+    }
+  ],
+  "avg_accuracy": {
+    "greedy": 0.95,
+    "sc_k3": 0.95,
+    "sc_k5": 0.95
+  },
+  "avg_latency": {
+    "greedy": 0.255,
+    "sc_k3": 0.697,
+    "sc_k5": 1.1265
+  }
+}

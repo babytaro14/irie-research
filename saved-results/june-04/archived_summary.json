@@ -1,0 +1,166 @@
+{
+  "strategy_screener": {
+    "1": {
+      "accuracy": {
+        "n": 200,
+        "mean": 0.95,
+        "std": 0.218492,
+        "ci95_low": 0.919719,
+        "ci95_high": 0.980281
+      },
+      "latency_sec": {
+        "n": 200,
+        "mean": 0.179802,
+        "std": 0.067469,
+        "ci95_low": 0.170451,
+        "ci95_high": 0.189153
+      },
+      "cost_usd": {
+        "n": 200,
+        "mean": 0.000165,
+        "std": 5e-06,
+        "ci95_low": 0.000164,
+        "ci95_high": 0.000166
+      }
+    },
+    "3": {
+      "accuracy": {
+        "n": 200,
+        "mean": 0.95,
+        "std": 0.218492,
+        "ci95_low": 0.919719,
+        "ci95_high": 0.980281
+      },
+      "latency_sec": {
+        "n": 200,
+        "mean": 0.54005,
+        "std": 0.180558,
+        "ci95_low": 0.515026,
+        "ci95_high": 0.565074
+      },
+      "cost_usd": {
+        "n": 200,
+        "mean": 0.000494,
+        "std": 1.5e-05,
+        "ci95_low": 0.000492,
+        "ci95_high": 0.000496
+      }
+    },
+    "5": {
+      "accuracy": {
+        "n": 200,
+        "mean": 0.95,
+        "std": 0.218492,
+        "ci95_low": 0.919719,
+        "ci95_high": 0.980281
+      },
+      "latency_sec": {
+        "n": 200,
+        "mean": 0.902363,
+        "std": 0.226517,
+        "ci95_low": 0.870969,
+        "ci95_high": 0.933757
+      },
+      "cost_usd": {
+        "n": 200,
+        "mean": 0.000824,
+        "std": 2.4e-05,
+        "ci95_low": 0.000821,
+        "ci95_high": 0.000828
+      }
+    }
+  },
+  "behavioral_analytics": {
+    "by_memory": {
+      "True": {
+        "f1": {
+          "n": 9,
+          "mean": 0.924603,
+          "std": 0.095238,
+          "ci95_low": 0.862381,
+          "ci95_high": 0.986825
+        },
+        "precision": {
+          "n": 9,
+          "mean": 0.872222,
+          "std": 0.158333,
+          "ci95_low": 0.768778,
+          "ci95_high": 0.975667
+        },
+        "recall": {
+          "n": 9,
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0
+        },
+        "latency_sec": {
+          "n": 9,
+          "mean": 1.313056,
+          "std": 0.196402,
+          "ci95_low": 1.184739,
+          "ci95_high": 1.441372
+        }
+      },
+      "False": {
+        "f1": {
+          "n": 9,
+          "mean": 0.930159,
+          "std": 0.084649,
+          "ci95_low": 0.874854,
+          "ci95_high": 0.985463
+        },
+        "precision": {
+          "n": 9,
+          "mean": 0.916667,
+          "std": 0.125,
+          "ci95_low": 0.835,
+          "ci95_high": 0.998333
+        },
+        "recall": {
+          "n": 9,
+          "mean": 0.962963,
+          "std": 0.111111,
+          "ci95_low": 0.89037,
+          "ci95_high": 1.035556
+        },
+        "latency_sec": {
+          "n": 9,
+          "mean": 1.0189,
+          "std": 0.189645,
+          "ci95_low": 0.894999,
+          "ci95_high": 1.142801
+        }
+      }
+    },
+    "by_profile": {
+      "profile_a_loss_monday_vix": {
+        "f1": {
+          "n": 3,
+          "mean": 1.0,
+          "std": 0.0,
+          "ci95_low": 1.0,
+          "ci95_high": 1.0
+        }
+      },
+      "profile_b_recency_overconfidence": {
+        "f1": {
+          "n": 3,
+          "mean": 0.857143,
+          "std": 0.0,
+          "ci95_low": 0.857143,
+          "ci95_high": 0.857143
+        }
+      },
+      "profile_c_undertrading_loss_aversion": {
+        "f1": {
+          "n": 3,
+          "mean": 0.916667,
+          "std": 0.144338,
+          "ci95_low": 0.753333,
+          "ci95_high": 1.08
+        }
+      }
+    }
+  }
+}
